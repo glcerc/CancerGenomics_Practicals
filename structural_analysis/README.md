@@ -80,8 +80,6 @@ Structural variant calls were based on short-read sequencing. Breakpoint positio
 - `results/facets_summary/` — FACETS summary and QC tables
 - `figures/` — IGV and FACETS visualizations
 
-The full analysis notebook is submitted separately.
-
 ## Tools
 
 - DELLY
