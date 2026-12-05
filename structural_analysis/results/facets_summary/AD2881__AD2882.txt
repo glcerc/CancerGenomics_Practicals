@@ -1,0 +1,2 @@
+sample	purity	ploidy	diplogr	facets_version	cval	snp_nbhd	min_nhet	ndepth	genome	seed	flags	input_file	genome_doubled	fraction_cna	hypoploid	fraction_loh	lst	ntai	hrd_loh
+AD2881__AD2882	0.3	2.1	2.1	0.6.0	100	250	15	35	hg38	100		AD2881__AD2882.snp_pileup.gz	FALSE	0.15	FALSE	0.00073	5	5	0
